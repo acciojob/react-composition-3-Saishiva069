@@ -1,13 +1,24 @@
 
 import React from "react";
-import './../styles/App.css';
+import Tooltip from "./components/Tooltip";
+import "./../styles/App.css";
 
 const App = () => {
   return (
-    <div>
-        {/* Do not remove the main div */}
-    </div>
-  )
-}
+    <div className="App">
+      <Tooltip text="This is a heading tooltip">
+        <h1>Hover over me</h1>
+      </Tooltip>
 
-export default App
+      <Tooltip text="This is a paragraph tooltip">
+        <p>React is a JavaScript library</p>
+      </Tooltip>
+
+      <Tooltip text="This is a button tooltip">
+        <button>Click Me</button>
+      </Tooltip>
+    </div>
+  );
+};
+
+export default App;
